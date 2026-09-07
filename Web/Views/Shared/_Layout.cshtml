@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords"
+          content="Audai, Alsharani, Angular, C++, C#, Python, Java, JavaScript, TypeScript, NodeJS, .NET, FrontEnd, BackEnd, FullStack, Web, Desktop, Development">
+    <meta name="description" content="Software Engineer Portfolio Website.....">
+    <meta name="author" content="Audai Salman Alsharani">
+
+    <title data-translate-key="title"></title>
+
+    <link rel="icon" type="image/x-icon" href="~/img/portfolio.ico" />
+    <link rel="stylesheet" href="~/css/style.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+          integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div>@RenderBody()</div>
+
+    <!--CONTROL-->
+    <nav>
+        <!-- <img id="logo" src="~/img/logo.svg" class="logo" alt="logo image"> -->
+        <div class="tools">
+            <input hidden type="checkbox" id="checkbox">
+            <label id="menu-btn" class="toggle" for="checkbox">
+                <div class="bars" id="bar1"></div>
+                <div class="bars" id="bar2"></div>
+                <div class="bars" id="bar3"></div>
+            </label>
+
+            <div class="theme-btn">
+                <i hidden id="sun" class="fas fa-sun"></i>
+                <i hidden id="moon" class="fas fa-moon"></i>
+            </div>
+
+            <div class="lang-btn">
+                <i id="lang" class="fas fa-language"></i>
+            </div>
+        </div>
+        <div id="menu" class="controls">
+            <div id="home" class="control active-btn" data-id="home">
+                <i class="fas fa-home"></i>
+            </div>
+            <div id="about" class="control" data-id="about">
+                <i class="fas fa-user"></i>
+            </div>
+            <div id="portfolio" class="control" data-id="portfolio">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <div id="blog" class="control" data-id="blog">
+                <i class="far fa-newspaper"></i>
+            </div>
+            <div id="contact" class="control" data-id="contact">
+                <i class="fas fa-envelope"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!--COPYRIGHT-->
+    <footer>
+        <div class="copyright">
+            <p data-translate-key="Implementation"></p>
+        </div>
+    </footer>
+
+    <script type="module" src="~/js/app.js"></script>
+</body>
+
+
